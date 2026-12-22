@@ -14,6 +14,8 @@ In my OpenVAS lab, I reviewed outdated software and configuration issues, priori
 
 | Project | What to look for |
 | --- | --- |
+| [OpenVAS assessment](https://github.com/suri9515/openvas-vulnerability-assessment) | How I separated a scanner warning from three host findings and defined retest criteria. |
+| [MAC Changer lab](https://github.com/suri9515/macchanger-network-lab) | What Ethernet frames can tell us about device identity and where MAC filtering falls short. |
 | [Network assessment notes](https://github.com/suri9515/nmap) | How I separate an observed service from a confirmed security finding and document a retest. |
 | [AINTA](https://github.com/suri9515/AINTA_Project) | How network flow features, Isolation Forest scores and rule matches help explain an alert. |
 | [Python firewall rule lab](https://github.com/suri9515/firewall-project) | How Scapy checks observed traffic against IP and port rules and logs matches. |
