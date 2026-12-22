@@ -1,16 +1,28 @@
-## Hi there 👋
+# Venkata Surendra Reddy Allampati
 
-<!--
-**suri9515/suri9515** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Offensive security · Vulnerability assessment · Python**
 
-Here are some ideas to get you started:
+I’m a 2026 Computer Science graduate looking for entry-level penetration testing and vulnerability assessment roles in Bengaluru or Hyderabad. I completed cybersecurity internships at DigitDefence and Elevate Labs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/venkata-surendra-reddy-allampati-11409929a/) · [Portfolio](https://portfolio-xv5m.vercel.app/)
+
+## Assessment work
+
+In my OpenVAS lab, I reviewed outdated software and configuration issues, prioritized findings using CVSS and exploitability, and wrote remediation recommendations. I also used Wazuh to investigate endpoint alerts and verify fixes through follow-up scans.
+
+## Selected projects
+
+| Project | What to look for |
+| --- | --- |
+| [Network assessment notes](https://github.com/suri9515/nmap) | How I separate an observed service from a confirmed security finding and document a retest. |
+| [AINTA](https://github.com/suri9515/AINTA_Project) | How network flow features, Isolation Forest scores and rule matches help explain an alert. |
+| [Python firewall rule lab](https://github.com/suri9515/firewall-project) | How Scapy checks observed traffic against IP and port rules and logs matches. |
+
+## Technical focus
+
+- **Web security** — Burp Suite, OWASP Top 10
+- **Network assessment** — Nmap, OpenVAS, Wireshark, TCP/IP
+- **Reporting** — CVSS, remediation guidance, retesting
+- **Development** — Python, Bash, SQL, Git, Linux
+
+Open to full-time roles and internships in application security and VAPT.
