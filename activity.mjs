@@ -16,9 +16,9 @@ for(const [i,week] of c.weeks.entries()){
    blocks+=polygon([pt(1,10),pt(15,2),pt(15,2-h),pt(1,10-h)].join(' '),'#168398')
   }
   blocks+=polygon([pt(0,-h),pt(15,2-h),pt(1,10-h),pt(-14,8-h)].join(' '),n?'#66fff4':'#233050')+'</g>'
-  points.push([x,y-h+5])
+  points.push([x,y-h+5,i])
  }
 }
-let route=points.map(p=>p.join(',')).join(' ')
-const footer=c.totalContributions+' contributions in the past year    /    '+repositories.totalCount+' public repos    /    '+followers.totalCount+' followers'
+let route=points.sort((a,b)=>a[2]-b[2] || (a[2]%2?-1:1)*(a[1]-b[1])).map(p=>p.slice(0,2).join(',')).join(' ')
+const footer=c.totalContributions+' contributions in the past year    /    '+repositories.totalCount+' public repositories'
 writeFileSync('activity.svg','<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="370" viewBox="0 0 1080 370"><rect width="1080" height="370" rx="18" fill="#080d20"/><g font-family="monospace" font-size="18" fill="#c6d7ff"><text x="36" y="45" letter-spacing="3">GITHUB ACTIVITY</text><text x="36" y="337">'+footer+'</text></g>'+blocks+'<style>@media(prefers-reduced-motion:no-preference){path{animation:slither 38s linear infinite}}@keyframes slither{to{stroke-dashoffset:-1000}}</style><path d="M'+route+'" pathLength="1000" stroke="#f5c673" stroke-width="5" stroke-linecap="round" stroke-dasharray="15 985" fill="none"/></svg>')

@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Security labs · Venkata Surendra Reddy Allampati</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 72% 42%,#171638,transparent 53%),#060a16;color:#f2f3ff;font:17px/1.6 system-ui}header,main,nav{width:min(1100px,90%);margin:auto}header{display:flex;justify-content:space-between;border-bottom:1px solid #303449;padding:26px 0}a{color:#70f9eb;text-decoration:none}a:hover{text-decoration:underline}main{display:grid;grid-template-columns:46% 54%;align-items:center;min-height:66vh}small,button,header{font:14px/1.5 monospace}small{color:#75f9ec;letter-spacing:2px}h1{font-size:clamp(40px,5vw,74px);line-height:1.02;letter-spacing:-.05em;margin:24px 0}p{color:#bdc6de;max-width:420px;min-height:85px}canvas{width:100%;aspect-ratio:1;display:block;touch-action:pan-y;cursor:grab}figure{margin:0;text-align:center}button{cursor:pointer;color:#c4cce6;background:transparent;border:1px solid #39405e;padding:12px;border-radius:9px}button:hover,button[aria-pressed=true]{color:#8ffff2;border-color:#75f9ec;background:#112837}nav{display:flex;gap:10px;flex-wrap:wrap;padding:28px 0}nav button{flex:auto}figure button{border:0}aside{font:13px monospace;color:#a09fc4} @media(max-width:750px){main{display:flex;flex-direction:column-reverse;align-items:stretch}canvas{width:min(100%,35vh);margin:auto}header{font-size:12px}figure{margin-bottom:18px}p{min-height:0}h1{margin:12px 0}}
+</style><header><span>VENKATA SURENDRA REDDY ALLAMPATI</span><a href="https://portfolio-xv5m.vercel.app/">Portfolio ↗</a></header>
+<main><section aria-live="polite"><small></small><h1></h1><p></p><a id="repo">Explore repository ↗</a></section><figure><canvas aria-label="Rotating 3D torus knot"></canvas><aside>Drag to rotate · <button id="motion"></button></aside></figure></main><nav aria-label="Choose a project"></nav>
+<script>
+const labs=[["OpenVAS assessment","openvas-vulnerability-assessment","How I separated a scanner warning from three host findings and defined retest criteria."],["MAC Changer lab","macchanger-network-lab","What Ethernet frames can tell us about device identity and where MAC filtering falls short."],["Network assessment notes","nmap","How I separate an observed service from a confirmed security finding and document a retest."],["AINTA","AINTA_Project","How network flow features, Isolation Forest scores and rule matches help explain an alert."],["Python firewall rule lab","firewall-project","How Scapy checks observed traffic against IP and port rules and logs matches."]],q=s=>document.querySelector(s),canvas=q('canvas'),c=canvas.getContext('2d'),{sin,cos,PI}=Math
+let angle=.4,tilt=.65,index=0,drag=null,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,last=0
+function show(i){
+ index=i;let [name,slug,desc]=labs[i]
+ q('small').textContent='SECURITY LABS  /  0'+(i+1)
+ q('h1').textContent=name;q('p').textContent=desc;q('#repo').href='https://github.com/suri9515/'+slug
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+}
+labs.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i);q('nav').append(b)})
+show(0)
+function label(){q('#motion').textContent=playing?'Pause motion':'Play motion'}
+label();q('#motion').onclick=()=>{playing=!playing;label()}
+canvas.width=canvas.height=1050
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]}
+canvas.onpointermove=e=>{if(drag){angle+=(e.clientX-drag[0])*.012;tilt+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY]}}
+canvas.onlostpointercapture=()=>drag=null
+function draw(now){
+ requestAnimationFrame(draw);if(now-last<32)return
+ if(playing&&!drag)angle+=Math.min(60,now-last)*.00029;last=now
+ c.clearRect(0,0,1050,1050);let dots=[]
+ for(let i=0;i<250;i++){
+ let t=i*2*PI/250,a=2*t+angle,b=(3+index*2)*t
+ for(let j=0;j<22;j++){
+ let v=j*2*PI/22,r=252+(96+42*cos(v))*cos(b)+32*sin(v),x=r*cos(a),y=r*sin(a),z=(96+42*cos(v))*sin(b)+32*cos(v),d=y*sin(tilt)+z*cos(tilt),s=1450/(1450-d)
+ dots.push([d,525+x*s,525+(y*cos(tilt)-z*sin(tilt))*s,s,220+45*sin(a+v*.2)])}}
+ dots.sort((a,b)=>a[0]-b[0]);for(let [d,x,y,s,h] of dots){c.fillStyle='hsl('+h+' 98% '+(52+d*.08)+'%)';c.beginPath();c.arc(x,y,3.1*s,0,PI*2);c.fill()}
+}
+requestAnimationFrame(draw)
+</script></html>

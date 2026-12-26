@@ -20,17 +20,14 @@ In my [OpenVAS lab](https://github.com/suri9515/openvas-vulnerability-assessment
 | [AINTA](https://github.com/suri9515/AINTA_Project) | How network flow features, Isolation Forest scores and rule matches help explain an alert. |
 | [Python firewall rule lab](https://github.com/suri9515/firewall-project) | How Scapy checks observed traffic against IP and port rules and logs matches. |
 
-## Technical focus
-
-- **Web security** — Burp Suite, OWASP Top 10
-- **Network assessment** — Nmap, OpenVAS, Wireshark, TCP/IP
-- **Reporting** — CVSS, remediation guidance, retesting
-- **Development** — Python, Bash, SQL, Git, Linux
-
-Open to full-time roles and internships in application security and VAPT.
-
 ### Toolkit
 
 **Web and network testing** · Burp Suite, OWASP Top 10, Nmap, OpenVAS, Wireshark  
 **Monitoring and reporting** · Wazuh SIEM, endpoint alert investigation, CVSS, remediation and retesting  
 **Development** · Python, Bash, SQL, Git, Linux
+
+### Contribution skyline
+
+![Daily GitHub contributions shown as a 3D skyline with an animated gold trail](activity.svg)
+
+Each tile represents a day. Taller towers indicate more contributions. [View the daily refresh](https://github.com/suri9515/suri9515/actions/workflows/activity.yml).
