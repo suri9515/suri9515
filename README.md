@@ -1,16 +1,16 @@
+[![Venkata Surendra Reddy Allampati — Application Security and VAPT](core.svg)](https://portfolio-xv5m.vercel.app/)
+
 # Venkata Surendra Reddy Allampati
 
-**Offensive security · Vulnerability assessment · Python**
+I’m a 2026 Computer Science graduate looking for **application security and VAPT** roles in Bengaluru or Hyderabad. I’ve completed internships at WieLabs Tech, DigitDefence and Elevate Labs.
 
-I’m a 2026 Computer Science graduate looking for entry-level penetration testing and vulnerability assessment roles in Bengaluru or Hyderabad. I completed cybersecurity internships at DigitDefence and Elevate Labs.
+[3D portfolio](https://portfolio-xv5m.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/venkata-surendra-reddy-allampati-11409929a/) · [Project repositories](https://github.com/suri9515?tab=repositories)
 
-[LinkedIn](https://www.linkedin.com/in/venkata-surendra-reddy-allampati-11409929a/) · [Portfolio](https://portfolio-xv5m.vercel.app/)
+### What the highest score missed
 
-## Assessment work
+In my [OpenVAS lab](https://github.com/suri9515/openvas-vulnerability-assessment), all three hosts showed a 10.0 alert. The warning pointed to the scanner itself. I separated that issue from the host findings and prioritized deprecated TLS versions for remediation and retesting.
 
-In my OpenVAS lab, I reviewed outdated software and configuration issues, prioritized findings using CVSS and exploitability, and wrote remediation recommendations. I also used Wazuh to investigate endpoint alerts and verify fixes through follow-up scans.
-
-## Selected projects
+### Selected projects
 
 | Project | What to look for |
 | --- | --- |
@@ -28,3 +28,9 @@ In my OpenVAS lab, I reviewed outdated software and configuration issues, priori
 - **Development** — Python, Bash, SQL, Git, Linux
 
 Open to full-time roles and internships in application security and VAPT.
+
+### Toolkit
+
+**Web and network testing** · Burp Suite, OWASP Top 10, Nmap, OpenVAS, Wireshark  
+**Monitoring and reporting** · Wazuh SIEM, endpoint alert investigation, CVSS, remediation and retesting  
+**Development** · Python, Bash, SQL, Git, Linux
